@@ -25,3 +25,29 @@ Security:    DevSecOps Practices | Secure Pipelines | Vulnerability Scanning
 MLOps:       Model Deployment | ML Pipelines | Automation  
 Cloud:       AWS (Learning)  
 OS:          Linux  
+```
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Jyesht-2108&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jyesht-2108&theme=tokyonight" />
+</p>
+
+---
+
+## 🚀 Current Focus
+
+- Integrating security into CI/CD pipelines  
+- Automating infrastructure & deployments  
+- Learning scalable ML model deployment  
+
+---
+
+## ⚡ Engineering Philosophy
+
+> Security is not an add-on.  
+> Automation is not optional.  
+> Scalability is intentional.
